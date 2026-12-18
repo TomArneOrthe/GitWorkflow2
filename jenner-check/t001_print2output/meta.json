@@ -1,0 +1,1 @@
+{"bundle":"t001_print2output","source_file":"Print2output.sas","source_blob_sha":"ef4fa5eadd0a5ffe08dd5e1a1f5ee3362bdb8528","source_commit":"2eadb452a32bd7273557ae1d59dbcd109b8d0a23","notes":"PROC PRINT of sashelp.class with ODS PDF output; only the hardcoded Windows project path was redirected to the bundle directory."}
